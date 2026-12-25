@@ -1,6 +1,6 @@
 cask "mference" do
-  version "0.3.0"
-  sha256 "e6734675e48c5c0e7409d410c73f41f14a856cd98c739580e1e7700c929c3307"
+  version "0.4.0"
+  sha256 "d4d30f3c1fd76482627635e2c9324a3ab7e57e6cdd01d405e6e99e2970c17db0"
 
   url "https://github.com/NeelM0906/Mference/releases/download/v#{version}/Mference.dmg"
   name "Mference"
